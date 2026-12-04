@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "e455m-derivational-repair-2026-11-27": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e455m-derivational-repair-2026-11-27/",
+   "decision_id": "fd_8d618e0eb45341f6b2442642",
+   "ip_flagged": 0,
+   "merkle_root": "8f3c318d2779943fc0969e5aed2410f6c31913dd0d6340cc76bfe32908efdee3",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000000723",
+   "seal_number": 723,
+   "sealed_at": "2026-11-28T12:43:53Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry restored from the signed seal file)"
+  }
+ }
+}

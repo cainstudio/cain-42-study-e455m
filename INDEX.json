@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e455m-derivational-repair-2026-11-27",
+  "seal": "OMEGA-000000723",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-28T12:43:53Z",
+  "sealed_merkle_root": "8f3c318d2779943fc0969e5aed2410f6c31913dd0d6340cc76bfe32908efdee3",
+  "root_matches": true,
+  "study_verdict": "DERIVATIONAL_SELF_REPAIR_SUPPORTED"
+ }
+]
